@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Product Catalog</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="products.js" defer></script>
+
+</head>
+
+
+<body>
+
+<h1>Interactive Product Catalog</h1>
+
+
+<div class="controls">
+
+    <input 
+        type="text"
+        id="search"
+        placeholder="Search products..."
+    >
+
+
+    <select id="rating">
+        <option value="1">1+ Rating</option>
+        <option value="2">2+ Rating</option>
+        <option value="3">3+ Rating</option>
+        <option value="4" selected>4+ Rating</option>
+    </select>
+
+
+    <select id="price">
+
+        <option value="1000">All Prices</option>
+        <option value="100">Under $100</option>
+        <option value="50">Under $50</option>
+        <option value="25">Under $25</option>
+
+    </select>
+
+
+    <select id="sort">
+
+        <option value="default">Sort By</option>
+        <option value="priceLow">
+            Price Low → High
+        </option>
+
+        <option value="priceHigh">
+            Price High → Low
+        </option>
+
+        <option value="rating">
+            Highest Rating
+        </option>
+
+    </select>
+
+
+</div>
+
+
+
+<h3>Select Brands</h3>
+
+
+<div class="brands">
+
+<label>
+<input type="checkbox" value="Adidas" checked>
+Adidas
+</label>
+
+
+<label>
+<input type="checkbox" value="Nike" checked>
+Nike
+</label>
+
+
+<label>
+<input type="checkbox" value="Puma" checked>
+Puma
+</label>
+
+
+<label>
+<input type="checkbox" value="Crocs" checked>
+Crocs
+</label>
+
+
+<label>
+<input type="checkbox" value="Under Armour" checked>
+Under Armour
+</label>
+
+
+</div>
+
+
+<p id="count"></p>
+
+
+<div id="products"></div>
+
+
+
+</body>
+
+</html>
